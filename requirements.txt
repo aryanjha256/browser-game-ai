@@ -1,0 +1,104 @@
+# Browser Game AI - Requirements
+# Python 3.8+ required
+
+# ============================================================================
+# Core RL Framework
+# ============================================================================
+
+# Stable-Baselines3: High-quality RL algorithms (PPO, DQN, etc.)
+stable-baselines3>=2.0.0
+
+# Gymnasium: Standard RL environment API (successor to OpenAI Gym)
+gymnasium>=0.29.0
+
+# PyTorch: Deep learning framework (required by Stable-Baselines3)
+# Note: Install GPU version separately if you have CUDA
+# For CPU: torch>=2.0.0
+# For GPU: visit https://pytorch.org/get-started/locally/
+torch>=2.0.0
+
+# ============================================================================
+# Screen Capture & Computer Vision
+# ============================================================================
+
+# MSS: Ultra-fast cross-platform screen capture
+mss>=9.0.0
+
+# OpenCV: Image processing and computer vision
+opencv-python>=4.8.0
+
+# NumPy: Array operations and numerical computing
+numpy>=1.24.0
+
+# ============================================================================
+# Input Control
+# ============================================================================
+
+# PyAutoGUI: Cross-platform keyboard and mouse control
+pyautogui>=0.9.54
+
+# ============================================================================
+# Logging & Monitoring
+# ============================================================================
+
+# TensorBoard: Visualize training metrics
+tensorboard>=2.14.0
+
+# ============================================================================
+# Optional Dependencies
+# ============================================================================
+
+# Tesseract OCR: For score detection (optional, requires system tesseract)
+# pytesseract>=0.3.10
+
+# Pillow: Additional image processing capabilities
+Pillow>=10.0.0
+
+# Matplotlib: Plotting and visualization (for analysis)
+matplotlib>=3.7.0
+
+# ============================================================================
+# Development Tools (Optional)
+# ============================================================================
+
+# Jupyter: For experimentation and analysis
+# jupyter>=1.0.0
+# ipykernel>=6.25.0
+
+# Black: Code formatter
+# black>=23.7.0
+
+# Flake8: Linter
+# flake8>=6.1.0
+
+# ============================================================================
+# Installation Instructions
+# ============================================================================
+
+# Basic installation (CPU):
+#   pip install -r requirements.txt
+
+# GPU installation (NVIDIA CUDA):
+#   1. Install PyTorch with CUDA from https://pytorch.org/
+#   2. pip install -r requirements.txt (will skip torch)
+
+# For OCR support:
+#   1. Install system tesseract: 
+#      - Ubuntu/Debian: sudo apt-get install tesseract-ocr
+#      - macOS: brew install tesseract
+#      - Windows: Download from https://github.com/UB-Mannheim/tesseract/wiki
+#   2. Uncomment pytesseract above
+#   3. pip install pytesseract
+
+# ============================================================================
+# Version Notes
+# ============================================================================
+
+# Tested with:
+#   - Python 3.10+
+#   - Ubuntu 22.04 / Windows 11 / macOS 13+
+#   - CUDA 11.8 (for GPU training)
+
+# Minimum versions ensure compatibility with latest APIs
+# You can use newer versions, but these are known to work
+
